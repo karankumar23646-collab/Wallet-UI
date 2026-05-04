@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wallet UI</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dashboard">
+    <div class="header">
+      <h2>My Wallet</h2>
+      <span>Premium Account ✨</span>
+    </div>
+
+    <div class="balance-card">
+      <p>Total Balance</p>
+      <h1 id="balance">₹0</h1>
+    </div>
+
+    <div class="cards">
+      <div class="card card1">
+        <span>VISA</span>
+        <h3>**** 4829</h3>
+        <p>12/28</p>
+      </div>
+
+      <div class="card card2">
+        <span>MASTER</span>
+        <h3>**** 7631</h3>
+        <p>08/27</p>
+      </div>
+    </div>
+
+    <div class="spending">
+      <div class="row">
+        <span>Monthly Spending</span>
+        <span>72%</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+    </div>
+
+    <div class="transactions">
+      <h3>Recent Transactions</h3>
+
+      <div class="transaction">
+        <span>Netflix</span>
+        <span>-₹1200</span>
+      </div>
+
+      <div class="transaction">
+        <span>Spotify</span>
+        <span>-₹800</span>
+      </div>
+
+      <div class="transaction">
+        <span>Salary</span>
+        <span class="income">+₹24000</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
